@@ -13,7 +13,7 @@
 Trabalho há 3 anos com e-commerce e tecnologia, numa trajetória que começou organizando a loja e cresceu em responsabilidades a cada etapa.
 No dia a dia participo de homologação e implantação de sistemas (TEF, totem de autoatendimento, self-checkout e PDV), padronizo equipamentos e cuido de catálogos de lojas virtuais com foco em SEO.
 
-Fora do trabalho, construo: sites para negócios locais, automações em Python, ferramentas com IA, apps e jogos. Curso Análise e Desenvolvimento de Sistemas na UNIMAR (2027).
+Fora do trabalho, construo: sites para negócios locais, automações em Python, ferramentas com IA, apps. Curso Análise e Desenvolvimento de Sistemas na UNIMAR (2027).
 
 - 🧪 Homologação de TEF integrado ao iFood, totem e self-checkout
 - 🤖 Uso IA (Claude) para configurar sistemas e criar ferramentas que poupam horas de trabalho manual
@@ -38,7 +38,6 @@ Fora do trabalho, construo: sites para negócios locais, automações em Python,
 <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black">
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white">
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/APIs_REST-555?style=flat-square">
@@ -60,14 +59,13 @@ Fora do trabalho, construo: sites para negócios locais, automações em Python,
 | **Tratamento de imagens para e-commerce** | Remove o fundo de fotos de produto, ajusta proporção e exporta no tamanho padrão da loja virtual | JavaScript · IA |
 | [**processador-nfce**](https://github.com/JoaoPedro161205/processador-nfce) | Lê XMLs de NFC-e, valida cada nota e exporta as válidas em JSON | C# · .NET |
 | [**lucrokm**](https://github.com/JoaoPedro161205/lucrokm) | App Android que mostra o lucro líquido por km sobre as chamadas de corrida *(em desenvolvimento)* | Kotlin · Jetpack Compose |
-| [**cava-ou-corre**](https://github.com/JoaoPedro161205/cava-ou-corre) | Jogo multiplayer de mineração no Roblox, pensado para celular | Lua (Luau) · Roblox Studio |
 
 <details>
 <summary><b>Mais projetos</b></summary>
 
 - [**devspace**](https://github.com/JoaoPedro161205/devspace): rede social para desenvolvedores em monorepo (Next.js, NestJS, Prisma, PostgreSQL, Docker) *(em desenvolvimento)*
 - [**teste-de-qualidade-de-software**](https://github.com/JoaoPedro161205/teste-de-qualidade-de-software): testes de ponta a ponta com Cypress
-- [**api-csharp**](https://github.com/JoaoPedro161205/C-): API REST em ASP.NET documentada com Swagger
+- [**api-csharp**](https://github.com/JoaoPedro161205/api-csharp): API REST em ASP.NET documentada com Swagger
 - [**simulador-webhook-erp**](https://github.com/JoaoPedro161205/simulador-webhook-erp): recebe um pedido em JSON e valida os itens para envio ao ERP (PHP)
 
 </details>
