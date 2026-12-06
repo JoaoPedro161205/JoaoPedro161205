@@ -55,7 +55,7 @@ Fora do trabalho, construo: sites para negócios locais, automações em Python,
 | Projeto | O que faz | Stack |
 |---|---|---|
 | [**LUME – Sites para negócios locais**](https://home-swart-nine-20.vercel.app) · [código](https://github.com/JoaoPedro161205/lume-sites) | Vitrine com sites de demonstração para barbearia, cafeteria, clínica, academia, pet shop, restaurante e estética automotiva. Gera prévias personalizadas para cada cliente em prospecção | Next.js · TypeScript · Tailwind · Playwright · Vercel |
-| [**claudio-design-black**](https://github.com/JoaoPedro161205/claudio-design-black) | Site para uma barbearia em Santos/SP, com planos de assinatura, link de agendamento e exportação estática | Next.js · TypeScript · Tailwind |
+| [**site-barbearia-santos**](https://github.com/JoaoPedro161205/site-barbearia-santos) | Site para uma barbearia em Santos/SP, com planos de assinatura, link de agendamento e exportação estática | Next.js · TypeScript · Tailwind |
 | [**lume-leads**](https://github.com/JoaoPedro161205/lume-leads) | Busca negócios no Google Maps e monta uma planilha de prospecção por cidade, sem duplicados e com mensagem pronta para WhatsApp | Python · Google Sheets API |
 | **Tratamento de imagens para e-commerce** | Remove o fundo de fotos de produto, ajusta proporção e exporta no tamanho padrão da loja virtual | JavaScript · IA |
 | [**processador-nfce**](https://github.com/JoaoPedro161205/processador-nfce) | Lê XMLs de NFC-e, valida cada nota e exporta as válidas em JSON | C# · .NET |
